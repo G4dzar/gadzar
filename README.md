@@ -1,7 +1,8 @@
 # G A D Z A R  —  D O X - A G E N T
 
 <div align="center">
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/9a211241-ffd9-4580-b3d5-7f265533845b" />
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/17573701-55c7-4d59-b7ef-5cd0c1814534" />
+
 **$GADZAR Token on Solana**  
 
 
