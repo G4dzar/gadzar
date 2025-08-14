@@ -1,20 +1,15 @@
-# Tetsuo Dox Agent
+# G A D Z A R  —  D O X - A G E N T
 
 <div align="center">
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/9a211241-ffd9-4580-b3d5-7f265533845b" />
+**$GADZAR Token on Solana**  
 
-![Tetsuo AI Logo](https://github.com/user-attachments/assets/8db7cb9d-0514-4f12-80ab-2027dc58d522)
-
-[![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/tetsuo-ai)
-[![Website](https://img.shields.io/badge/Website-tetsuo.ai-blue?logo=internet-explorer&logoColor=white)](https://www.tetsuo.ai)
-
-**$TETSUO Token on Solana**  
-`Contract Address: 8i51XNNpGaKaj4G4nDdmQh95v4FKAxw8mhtaRoKd9tE8`
 
 </div>
 
 ## Overview
 
-Tetsuo Dox Agent is a research agent, designed for technically-focused responses with citations. Built on a graph-based architecture.
+G A D Z A R  —  D O X - A G E N T Dox Agent is a research agent, designed for technically-focused responses with citations. Built on a graph-based architecture.
 
 ![image](https://github.com/user-attachments/assets/1ab31816-e66e-4df3-bd9e-d2f80e7b60ad)
 
@@ -58,7 +53,7 @@ The agent:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/7etsuo/tetsuo-dox-agent.git
+git clone https://github.com/gadzar/rt/gadzar-dox-agent.git
 cd dox-agent
 ```
 
